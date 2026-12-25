@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="526.73111pt" height="364.103805pt" viewBox="0 0 526.73111 364.103805" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-25T12:53:30.169719</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 364.103805 
+L 526.73111 364.103805 
+L 526.73111 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 73.025312 318.861812 
+L 519.425313 318.861812 
+L 519.425313 63.837812 
+L 73.025312 63.837812 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="69.525312" y="98.928953" transform="rotate(-0 69.525312 98.928953)">Jawa-Bali</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="69.525312" y="163.328523" transform="rotate(-0 69.525312 163.328523)">Sumatera</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="69.525312" y="227.728953" transform="rotate(-0 69.525312 227.728953)">Sulawesi</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="69.525312" y="292.128953" transform="rotate(-0 69.525312 292.128953)">Kalimantan</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 73.025312 75.429812 
+L 500.96097 75.429812 
+L 500.96097 114.069812 
+L 73.025312 114.069812 
+z
+" clip-path="url(#p779b9c7a56)" style="fill: #c3c8d0; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 73.025312 139.829812 
+L 438.244638 139.829812 
+L 438.244638 178.469812 
+L 73.025312 178.469812 
+z
+" clip-path="url(#p779b9c7a56)" style="fill: #c3c8d0; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 73.025312 204.229812 
+L 180.148683 204.229812 
+L 180.148683 242.869812 
+L 73.025312 242.869812 
+z
+" clip-path="url(#p779b9c7a56)" style="fill: #c3c8d0; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 73.025312 268.629812 
+L 459.347421 268.629812 
+L 459.347421 307.269812 
+L 73.025312 307.269812 
+z
+" clip-path="url(#p779b9c7a56)" style="fill: #c3c8d0; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 500.96097 75.429812 
+L 519.425313 75.429812 
+L 519.425313 114.069812 
+L 500.96097 114.069812 
+z
+" clip-path="url(#p779b9c7a56)" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 438.244638 139.829812 
+L 519.425313 139.829812 
+L 519.425313 178.469812 
+L 438.244638 178.469812 
+z
+" clip-path="url(#p779b9c7a56)" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 180.148683 204.229812 
+L 519.425313 204.229812 
+L 519.425313 242.869812 
+L 180.148683 242.869812 
+z
+" clip-path="url(#p779b9c7a56)" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 459.347421 268.629812 
+L 519.425313 268.629812 
+L 519.425313 307.269812 
+L 459.347421 307.269812 
+z
+" clip-path="url(#p779b9c7a56)" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 73.025312 318.861812 
+L 519.425313 318.861812 
+" style="fill: none; stroke: #d0d0d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="286.993141" y="97.607234" transform="rotate(-0 286.993141 97.607234)">96%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="255.634975" y="162.007234" transform="rotate(-0 255.634975 162.007234)">82%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="126.586998" y="226.407234" transform="rotate(-0 126.586998 226.407234)">24%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="266.186367" y="290.807234" transform="rotate(-0 266.186367 290.807234)">87%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="510.193141" y="97.607234" transform="rotate(-0 510.193141 97.607234)">4%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="478.834975" y="162.007234" transform="rotate(-0 478.834975 162.007234)">18%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="349.786998" y="226.407234" transform="rotate(-0 349.786998 226.407234)">76%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="489.386367" y="290.807234" transform="rotate(-0 489.386367 290.807234)">13%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="73.025312" y="17.837812" transform="rotate(-0 73.025312 17.837812)">Sulawesi: listrik industri melampaui jaringan publik</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="73.025312" y="34.837812" transform="rotate(-0 73.025312 34.837812)">Porsi kapasitas beroperasi; seluruh captive berbahan bakar batu bara</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="73.025312" y="354.861812" transform="rotate(-0 73.025312 354.861812)">Sumber: Power-Lab data-indonesia-2025</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_12">
+     <path d="M 74.561312 56.485469 
+L 84.561312 56.485469 
+L 84.561312 47.535469 
+L 74.561312 47.535469 
+z
+" style="fill: #c3c8d0; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="89.561312" y="55.435469" transform="rotate(-0 89.561312 55.435469)">Jaringan PLN</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 164.941 56.485469 
+L 174.941 56.485469 
+L 174.941 47.535469 
+L 164.941 47.535469 
+z
+" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="179.941" y="55.435469" transform="rotate(-0 179.941 55.435469)">Captive industri</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p779b9c7a56">
+   <rect x="73.025312" y="63.837812" width="446.4" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>
