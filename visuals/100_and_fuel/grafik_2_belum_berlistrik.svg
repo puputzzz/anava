@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="497.788025pt" height="332.279805pt" viewBox="0 0 497.788025 332.279805" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-27T12:37:13.316019</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 332.279805 
+L 497.788025 332.279805 
+L 497.788025 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_2">
+    <path d="M 339.042193 216.192568 
+C 346.848568 201.810301 350.783978 185.642824 350.461 169.281749 
+C 350.138023 152.920673 345.567617 136.921106 337.199716 122.858129 
+C 328.831815 108.795152 316.95033 97.145899 302.724937 89.057186 
+C 288.499544 80.968472 272.412888 76.714736 256.048625 76.714736 
+L 256.048625 115.345505 
+C 265.718417 115.345505 275.224168 117.859077 283.630082 122.638771 
+C 292.035996 127.418465 299.056874 134.302114 304.001542 142.612055 
+C 308.946211 150.921997 311.646906 160.376286 311.837756 170.044194 
+C 312.028606 179.712102 309.703137 189.265612 305.090279 197.764224 
+z
+" style="fill: #f47230; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 197.461988 245.204779 
+C 208.260168 253.746978 220.797072 259.825085 234.191617 263.011937 
+C 247.586163 266.198789 261.517039 266.417938 275.005198 263.653983 
+C 288.493357 260.890028 301.215241 255.209271 312.27677 247.010951 
+C 323.338299 238.81263 332.474125 228.29341 339.042193 216.192568 
+L 305.090279 197.764224 
+C 301.209148 204.914721 295.810705 211.130624 289.274347 215.975087 
+C 282.737989 220.819549 275.220512 224.176359 267.250236 225.809606 
+C 259.279961 227.442852 251.048079 227.313354 243.133121 225.430215 
+C 235.218162 223.547075 227.809992 219.955466 221.429248 214.907803 
+z
+" style="fill: #f9a77c; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 164.320878 193.577415 
+C 166.800289 203.716131 170.943588 213.373977 176.581967 222.157468 
+C 182.220346 230.94096 189.276177 238.729167 197.461988 245.204779 
+L 221.429248 214.907803 
+C 216.592179 211.081305 212.422824 206.479183 209.091055 201.288938 
+C 205.759285 196.098693 203.310972 190.391784 201.845866 184.400724 
+z
+" style="fill: #8a93a0; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 167.582675 138.116035 
+C 164.289203 146.937253 162.333563 156.201671 161.780745 165.601418 
+C 161.227926 175.001165 162.084122 184.430952 164.320878 193.577415 
+L 201.845866 184.400724 
+C 200.524146 178.995997 200.018212 173.423849 200.344878 167.869453 
+C 200.671543 162.315057 201.827148 156.840629 203.773291 151.628091 
+z
+" style="fill: #a7aeb9; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 200.416103 94.842211 
+C 192.982763 100.261839 186.381114 106.738712 180.820649 114.067297 
+C 175.260185 121.395882 170.800352 129.497829 167.582675 138.116035 
+L 203.773291 151.628091 
+C 205.674645 146.535514 208.310001 141.748 211.59573 137.417473 
+C 214.881459 133.086946 218.782434 129.259702 223.174862 126.057195 
+z
+" style="fill: #c3c8d0; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 256.048625 76.714736 
+C 246.113124 76.714736 236.239586 78.282776 226.79293 81.360904 
+C 217.346273 84.439033 208.444329 88.988854 200.416103 94.842211 
+L 223.174862 126.057195 
+C 227.918814 122.598393 233.179054 119.909862 238.761169 118.090968 
+C 244.343284 116.272074 250.177647 115.345505 256.048625 115.345505 
+z
+" style="fill: #e0e3e8; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="320.600629" y="135.332748" transform="rotate(-0 320.600629 135.332748)">32,91%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(344.577088 115.065047)">Nusa Tenggara Timur</text>
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(344.577088 127.067782)">49.533 rumah · rasio 96,35%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="271.127717" y="247.32945" transform="rotate(-0 271.127717 247.32945)">27,74%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(276.728523 280.663259)">Jawa Timur</text>
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(276.728523 292.665993)">41.742 rumah · rasio 99,67%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="192.836511" y="214.320859" transform="rotate(-0 192.836511 214.320859)">10,53%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(73.806163 223.391599)">Kalimantan Tengah</text>
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(23.346788 235.394334)">15.848 rumah · rasio 98,05%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="181.062811" y="169.333092" transform="rotate(-0 181.062811 169.333092)">9,50%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(57.170313 161.693699)">Papua Pegunungan</text>
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(7.2 173.696433)">14.303 rumah · rasio 94,02%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="196.20819" y="128.340041" transform="rotate(-0 196.20819 128.340041)">9,29%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(104.566117 105.475049)">Papua Tengah</text>
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(27.970805 117.477783)">13.975 rumah · rasio 94,49%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="232.777049" y="102.323593" transform="rotate(-0 232.777049 102.323593)">10,03%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(147.650508 69.795348)">33 provinsi lain</text>
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(153.309883 81.798082)">15.089 rumah</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(228.721438 167.061052)">150.490</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(208.330813 181.464333)">rumah tangga</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="32.848625" y="17.837812" transform="rotate(-0 32.848625 17.837812)">60,65% rumah tanpa listrik ada di NTT dan Jawa Timur</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="32.848625" y="34.837812" transform="rotate(-0 32.848625 34.837812)">Rumah tangga belum berlistrik per provinsi, 2024; rasio = rasio elektrifikasi</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="32.848625" y="323.037812" transform="rotate(-0 32.848625 323.037812)">Sumber: Statistik Ketenagalistrikan 2024, ESDM</text>
+   </g>
+  </g>
+ </g>
+</svg>
