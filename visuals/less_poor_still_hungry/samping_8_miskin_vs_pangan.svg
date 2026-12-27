@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="513.66406pt" height="403.367805pt" viewBox="0 0 513.66406 403.367805" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-27T14:15:52.976667</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.367805 
+L 513.66406 403.367805 
+L 513.66406 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 48.649961 344.125812 
+L 495.049961 344.125812 
+L 495.049961 55.837812 
+L 48.649961 55.837812 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 48.649961 344.125812 
+L 48.649961 55.837812 
+" clip-path="url(#p3d28986b30)" style="fill: none; stroke: #ececec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="48.649961" y="355.983234" transform="rotate(-0 48.649961 355.983234)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 166.123645 344.125812 
+L 166.123645 55.837812 
+" clip-path="url(#p3d28986b30)" style="fill: none; stroke: #ececec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="166.123645" y="355.983234" transform="rotate(-0 166.123645 355.983234)">10%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 283.597329 344.125812 
+L 283.597329 55.837812 
+" clip-path="url(#p3d28986b30)" style="fill: none; stroke: #ececec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="283.597329" y="355.983234" transform="rotate(-0 283.597329 355.983234)">20%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 401.071014 344.125812 
+L 401.071014 55.837812 
+" clip-path="url(#p3d28986b30)" style="fill: none; stroke: #ececec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="401.071014" y="355.983234" transform="rotate(-0 401.071014 355.983234)">30%</text>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 9.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="271.849961" y="369.844328" transform="rotate(-0 271.849961 369.844328)">Penduduk miskin</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <path d="M 48.649961 344.125812 
+L 495.049961 344.125812 
+" clip-path="url(#p3d28986b30)" style="fill: none; stroke: #ececec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="45.149961" y="348.304523" transform="rotate(-0 45.149961 348.304523)">0%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_11">
+      <path d="M 48.649961 264.045812 
+L 495.049961 264.045812 
+" clip-path="url(#p3d28986b30)" style="fill: none; stroke: #ececec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="45.149961" y="268.224523" transform="rotate(-0 45.149961 268.224523)">10%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13">
+      <path d="M 48.649961 183.965812 
+L 495.049961 183.965812 
+" clip-path="url(#p3d28986b30)" style="fill: none; stroke: #ececec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="45.149961" y="188.144523" transform="rotate(-0 45.149961 188.144523)">20%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_15">
+      <path d="M 48.649961 103.885812 
+L 495.049961 103.885812 
+" clip-path="url(#p3d28986b30)" style="fill: none; stroke: #ececec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="45.149961" y="108.064523" transform="rotate(-0 45.149961 108.064523)">30%</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 9.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="14.418516" y="199.981812" transform="rotate(-90 14.418516 199.981812)">Penduduk kekurangan pangan</text>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <path d="M 48.649961 344.125812 
+L 448.060487 71.853812 
+" clip-path="url(#p3d28986b30)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #666666"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 48.649961 344.125812 
+L 495.049961 344.125812 
+" style="fill: none; stroke: #d0d0d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="442.186803" y="67.049012" transform="rotate(-0 442.186803 67.049012)">sama besar</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="C0_0_a89924d89f" d="M 0 4.743416 
+C 1.257969 4.743416 2.464584 4.24362 3.354102 3.354102 
+C 4.24362 2.464584 4.743416 1.257969 4.743416 -0 
+C 4.743416 -1.257969 4.24362 -2.464584 3.354102 -3.354102 
+C 2.464584 -4.24362 1.257969 -4.743416 0 -4.743416 
+C -1.257969 -4.743416 -2.464584 -4.24362 -3.354102 -3.354102 
+C -4.24362 -2.464584 -4.743416 -1.257969 -4.743416 0 
+C -4.743416 1.257969 -4.24362 2.464584 -3.354102 3.354102 
+C -2.464584 4.24362 -1.257969 4.743416 0 4.743416 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="193.495014" y="275.257012" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="135.110593" y="286.468212" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="111.498382" y="282.704452" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="121.01375" y="256.838612" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="133.11354" y="262.284052" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="167.88575" y="296.558292" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="190.558171" y="268.049812" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="166.123645" y="259.080852" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="107.386803" y="264.045812" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="100.808277" y="271.333092" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="98.928698" y="318.340052" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="131.116487" y="302.243972" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="160.015014" y="275.176932" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="168.82554" y="276.778532" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="160.249961" y="279.661412" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="114.787645" y="321.062772" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="92.350171" y="317.218932" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="187.033961" y="322.744452" style="fill: #257de0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="267.151014" y="247.068852" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="121.01375" y="234.015812" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="109.618803" y="278.460212" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="93.759856" y="311.933652" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="109.383856" y="275.096852" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="113.730382" y="228.169972" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="127.474803" y="299.040772" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="176.931224" y="257.559332" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="137.929961" y="289.110852" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="172.467224" y="267.649412" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="204.185119" y="221.443252" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="170.940066" y="287.028772" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="229.324487" y="99.561492" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="116.902171" y="121.263172" style="fill: #f47230; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="291.350593" y="180.602452" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="259.515224" y="171.313172" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="273.72954" y="135.036932" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="280.190593" y="123.825732" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="388.148908" y="85.467412" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+    <g clip-path="url(#p3d28986b30)">
+     <use xlink:href="#C0_0_a89924d89f" x="401.423435" y="114.136052" style="fill: #c3c8d0; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(125.902171 111.858485)">Maluku Utara</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(125.902171 123.861219)">miskin 5,8%</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(125.902171 135.863954)">kurang pangan 27,8%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(196.033961 313.339374)">NTB</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(196.033961 325.342109)">miskin 11,8%</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(196.033961 337.344843)">kurang pangan 2,7%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="238.324487" y="102.159539" transform="rotate(-0 238.324487 102.159539)">Maluku</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="276.151014" y="249.666509" transform="rotate(-0 276.151014 249.666509)">NTT</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="379.148908" y="88.065459" transform="rotate(-0 379.148908 88.065459)">Papua Tengah</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="410.423435" y="126.733709" transform="rotate(-0 410.423435 126.733709)">Papua Pegunungan</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="48.649961" y="17.837812" transform="rotate(-0 48.649961 17.837812)">Kemiskinan rendah tidak selalu berarti cukup pangan</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="48.649961" y="35.837812" transform="rotate(-0 48.649961 35.837812)">Tiap titik = satu provinsi, 2025 (kemiskinan: Maret)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="48.649961" y="394.125812" transform="rotate(-0 48.649961 394.125812)">Sumber: Badan Pangan Nasional; BPS</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3d28986b30">
+   <rect x="48.649961" y="55.837812" width="446.4" height="288.288"/>
+  </clipPath>
+ </defs>
+</svg>

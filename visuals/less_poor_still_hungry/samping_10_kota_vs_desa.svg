@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="572.472969pt" height="344.103805pt" viewBox="0 0 572.472969 344.103805" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-27T14:15:54.841433</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 344.103805 
+L 572.472969 344.103805 
+L 572.472969 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 118.872969 310.861812 
+L 565.272969 310.861812 
+L 565.272969 55.837812 
+L 118.872969 55.837812 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="115.372969" y="298.934174" transform="rotate(-0 115.372969 298.934174)">Rata-rata Indonesia</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="115.372969" y="272.089543" transform="rotate(-0 115.372969 272.089543)">Gorontalo</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="115.372969" y="245.244481" transform="rotate(-0 115.372969 245.244481)">Papua Barat</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="115.372969" y="218.39985" transform="rotate(-0 115.372969 218.39985)">Papua Pegunungan</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="115.372969" y="191.555648" transform="rotate(-0 115.372969 191.555648)">Maluku</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="115.372969" y="164.710587" transform="rotate(-0 115.372969 164.710587)">Papua Barat Daya</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="115.372969" y="137.866385" transform="rotate(-0 115.372969 137.866385)">Papua Selatan</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="115.372969" y="111.021753" transform="rotate(-0 115.372969 111.021753)">Papua Tengah</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="115.372969" y="84.176692" transform="rotate(-0 115.372969 84.176692)">Papua</text>
+     </g>
+    </g>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 193.887577 294.755034 
+L 235.616273 294.755034 
+" clip-path="url(#paf75232ac4)" style="fill: none; stroke: #dfe3e8; stroke-width: 6"/>
+    <path d="M 173.993664 267.910402 
+L 330.427751 267.910402 
+" clip-path="url(#paf75232ac4)" style="fill: none; stroke: #dfe3e8; stroke-width: 6"/>
+    <path d="M 218.051404 241.06577 
+L 379.725838 241.06577 
+" clip-path="url(#paf75232ac4)" style="fill: none; stroke: #dfe3e8; stroke-width: 6"/>
+    <path d="M 254.733838 214.221139 
+L 432.905664 214.221139 
+" clip-path="url(#paf75232ac4)" style="fill: none; stroke: #dfe3e8; stroke-width: 6"/>
+    <path d="M 170.888273 187.376507 
+L 367.401317 187.376507 
+" clip-path="url(#paf75232ac4)" style="fill: none; stroke: #dfe3e8; stroke-width: 6"/>
+    <path d="M 215.72236 160.531876 
+L 416.89349 160.531876 
+" clip-path="url(#paf75232ac4)" style="fill: none; stroke: #dfe3e8; stroke-width: 6"/>
+    <path d="M 168.55923 133.687244 
+L 408.644795 133.687244 
+" clip-path="url(#paf75232ac4)" style="fill: none; stroke: #dfe3e8; stroke-width: 6"/>
+    <path d="M 182.048273 106.842612 
+L 483.174186 106.842612 
+" clip-path="url(#paf75232ac4)" style="fill: none; stroke: #dfe3e8; stroke-width: 6"/>
+    <path d="M 192.431925 79.997981 
+L 501.903577 79.997981 
+" clip-path="url(#paf75232ac4)" style="fill: none; stroke: #dfe3e8; stroke-width: 6"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="me04b5845d0" d="M 0 5.477226 
+C 1.452577 5.477226 2.845856 4.900111 3.872983 3.872983 
+C 4.900111 2.845856 5.477226 1.452577 5.477226 0 
+C 5.477226 -1.452577 4.900111 -2.845856 3.872983 -3.872983 
+C 2.845856 -4.900111 1.452577 -5.477226 0 -5.477226 
+C -1.452577 -5.477226 -2.845856 -4.900111 -3.872983 -3.872983 
+C -4.900111 -2.845856 -5.477226 -1.452577 -5.477226 0 
+C -5.477226 1.452577 -4.900111 2.845856 -3.872983 3.872983 
+C -2.845856 4.900111 -1.452577 5.477226 0 5.477226 
+z
+" style="stroke: #8a93a0"/>
+    </defs>
+    <g clip-path="url(#paf75232ac4)">
+     <use xlink:href="#me04b5845d0" x="193.887577" y="294.755034" style="fill: #8a93a0; stroke: #8a93a0"/>
+     <use xlink:href="#me04b5845d0" x="173.993664" y="267.910402" style="fill: #8a93a0; stroke: #8a93a0"/>
+     <use xlink:href="#me04b5845d0" x="218.051404" y="241.06577" style="fill: #8a93a0; stroke: #8a93a0"/>
+     <use xlink:href="#me04b5845d0" x="254.733838" y="214.221139" style="fill: #8a93a0; stroke: #8a93a0"/>
+     <use xlink:href="#me04b5845d0" x="170.888273" y="187.376507" style="fill: #8a93a0; stroke: #8a93a0"/>
+     <use xlink:href="#me04b5845d0" x="215.72236" y="160.531876" style="fill: #8a93a0; stroke: #8a93a0"/>
+     <use xlink:href="#me04b5845d0" x="168.55923" y="133.687244" style="fill: #8a93a0; stroke: #8a93a0"/>
+     <use xlink:href="#me04b5845d0" x="182.048273" y="106.842612" style="fill: #8a93a0; stroke: #8a93a0"/>
+     <use xlink:href="#me04b5845d0" x="192.431925" y="79.997981" style="fill: #8a93a0; stroke: #8a93a0"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="mf33703c420" d="M 0 5.477226 
+C 1.452577 5.477226 2.845856 4.900111 3.872983 3.872983 
+C 4.900111 2.845856 5.477226 1.452577 5.477226 0 
+C 5.477226 -1.452577 4.900111 -2.845856 3.872983 -3.872983 
+C 2.845856 -4.900111 1.452577 -5.477226 0 -5.477226 
+C -1.452577 -5.477226 -2.845856 -4.900111 -3.872983 -3.872983 
+C -4.900111 -2.845856 -5.477226 -1.452577 -5.477226 0 
+C -5.477226 1.452577 -4.900111 2.845856 -3.872983 3.872983 
+C -2.845856 4.900111 -1.452577 5.477226 0 5.477226 
+z
+" style="stroke: #f47230"/>
+    </defs>
+    <g clip-path="url(#paf75232ac4)">
+     <use xlink:href="#mf33703c420" x="235.616273" y="294.755034" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#mf33703c420" x="330.427751" y="267.910402" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#mf33703c420" x="379.725838" y="241.06577" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#mf33703c420" x="432.905664" y="214.221139" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#mf33703c420" x="367.401317" y="187.376507" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#mf33703c420" x="416.89349" y="160.531876" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#mf33703c420" x="408.644795" y="133.687244" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#mf33703c420" x="483.174186" y="106.842612" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#mf33703c420" x="501.903577" y="79.997981" style="fill: #f47230; stroke: #f47230"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 118.872969 310.861812 
+L 565.272969 310.861812 
+" style="fill: none; stroke: #d0d0d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="183.887577" y="297.612455" transform="rotate(-0 183.887577 297.612455)">6,7%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="163.993664" y="270.767824" transform="rotate(-0 163.993664 270.767824)">4,7%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="208.051404" y="243.923192" transform="rotate(-0 208.051404 243.923192)">9,2%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="244.733838" y="217.078561" transform="rotate(-0 244.733838 217.078561)">13,0%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="160.888273" y="190.233929" transform="rotate(-0 160.888273 190.233929)">4,4%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="205.72236" y="163.389298" transform="rotate(-0 205.72236 163.389298)">9,0%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="158.55923" y="136.544666" transform="rotate(-0 158.55923 136.544666)">4,1%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="172.048273" y="109.700034" transform="rotate(-0 172.048273 109.700034)">5,5%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="182.431925" y="82.855403" transform="rotate(-0 182.431925 82.855403)">6,6%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="192.431925" y="68.997981" transform="rotate(-0 192.431925 68.997981)">Kota</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="245.616273" y="297.612455" transform="rotate(-0 245.616273 297.612455)">11,0%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="340.427751" y="270.767824" transform="rotate(-0 340.427751 270.767824)">20,8%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="389.725838" y="243.923192" transform="rotate(-0 389.725838 243.923192)">25,9%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="442.905664" y="217.078561" transform="rotate(-0 442.905664 217.078561)">31,4%</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="377.401317" y="190.233929" transform="rotate(-0 377.401317 190.233929)">24,6%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="426.89349" y="163.389298" transform="rotate(-0 426.89349 163.389298)">29,7%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="418.644795" y="136.544666" transform="rotate(-0 418.644795 136.544666)">28,9%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="493.174186" y="109.700034" transform="rotate(-0 493.174186 109.700034)">36,5%</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="511.903577" y="82.855403" transform="rotate(-0 511.903577 82.855403)">38,5%</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="501.903577" y="68.997981" transform="rotate(-0 501.903577 68.997981)">Desa</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="118.872969" y="17.837812" transform="rotate(-0 118.872969 17.837812)">Di Papua, kemiskinan desa hampir 6 kali lipat kota</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="118.872969" y="35.837812" transform="rotate(-0 118.872969 35.837812)">% penduduk miskin, Maret 2025; 8 provinsi dengan selisih terbesar</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="118.872969" y="334.861812" transform="rotate(-0 118.872969 334.861812)">Sumber: BPS</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paf75232ac4">
+   <rect x="118.872969" y="55.837812" width="446.4" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>
