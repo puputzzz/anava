@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-27T14:15:48.209689</dc:date>
+    <dc:date>2026-12-27T14:19:14.104692</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -60,7 +60,7 @@ z
    <g id="matplotlib.axis_2"/>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="m0116ed7454" d="M 56.025 -104.327176 
+     <path id="m3a0c706817" d="M 56.025 -104.327176 
 L 56.025 -49.241992 
 L 90.9 -49.241992 
 L 125.775 -49.241992 
@@ -87,13 +87,13 @@ L 56.025 -104.327176
 z
 " style="stroke: #ffffff; stroke-width: 1.5"/>
     </defs>
-    <g clip-path="url(#p0b0b9cc351)">
-     <use xlink:href="#m0116ed7454" x="0" y="360.103805" style="fill: #8a93a0; stroke: #ffffff; stroke-width: 1.5"/>
+    <g clip-path="url(#p278b837a85)">
+     <use xlink:href="#m3a0c706817" x="0" y="360.103805" style="fill: #8a93a0; stroke: #ffffff; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="FillBetweenPolyCollection_2">
     <defs>
-     <path id="m443867b4ec" d="M 56.025 -258.106648 
+     <path id="mb173315afd" d="M 56.025 -258.106648 
 L 56.025 -104.327176 
 L 90.9 -95.146312 
 L 125.775 -86.985544 
@@ -120,13 +120,13 @@ L 56.025 -258.106648
 z
 " style="stroke: #ffffff; stroke-width: 1.5"/>
     </defs>
-    <g clip-path="url(#p0b0b9cc351)">
-     <use xlink:href="#m443867b4ec" x="0" y="360.103805" style="fill: #f9a77c; stroke: #ffffff; stroke-width: 1.5"/>
+    <g clip-path="url(#p278b837a85)">
+     <use xlink:href="#mb173315afd" x="0" y="360.103805" style="fill: #f9a77c; stroke: #ffffff; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="FillBetweenPolyCollection_3">
     <defs>
-     <path id="me59f1ceeca" d="M 56.025 -304.265992 
+     <path id="mf12c30575f" d="M 56.025 -304.265992 
 L 56.025 -258.106648 
 L 90.9 -246.885592 
 L 125.775 -238.4698 
@@ -153,8 +153,8 @@ L 56.025 -304.265992
 z
 " style="stroke: #ffffff; stroke-width: 1.5"/>
     </defs>
-    <g clip-path="url(#p0b0b9cc351)">
-     <use xlink:href="#me59f1ceeca" x="0" y="360.103805" style="fill: #dfe3e8; stroke: #ffffff; stroke-width: 1.5"/>
+    <g clip-path="url(#p278b837a85)">
+     <use xlink:href="#mf12c30575f" x="0" y="360.103805" style="fill: #dfe3e8; stroke: #ffffff; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="patch_3">
@@ -201,7 +201,7 @@ L 453.6 310.861812
   </g>
  </g>
  <defs>
-  <clipPath id="p0b0b9cc351">
+  <clipPath id="p278b837a85">
    <rect x="7.2" y="55.837812" width="446.4" height="255.024"/>
   </clipPath>
  </defs>
