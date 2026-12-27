@@ -1,0 +1,20 @@
+kelompok,nama,minimum,maksimum,satuan,periode,halaman
+tahap,Produksi,7.0,12.3,juta ton per tahun,2000-2019,22
+tahap,Pascapanen dan penyimpanan,6.1,9.9,juta ton per tahun,2000-2019,22
+tahap,Pemrosesan dan pengemasan,1.1,1.8,juta ton per tahun,2000-2019,22
+tahap,Distribusi dan pemasaran,3.2,7.6,juta ton per tahun,2000-2019,22
+tahap,Konsumsi,5.0,19.0,juta ton per tahun,2000-2019,22
+total,Total susut dan sisa pangan,23.0,48.0,juta ton per tahun,2000-2019,22
+kategori,Padi-padian,13.4,13.4,% suplai domestik yang hilang,2000-2019,24
+kategori,Makanan berpati,4.3,4.3,% suplai domestik yang hilang,2000-2019,24
+kategori,Gula,1.1,1.1,% suplai domestik yang hilang,2000-2019,24
+kategori,Buah biji berminyak,6.3,6.3,% suplai domestik yang hilang,2000-2019,24
+kategori,Buah-buahan,45.5,45.5,% suplai domestik yang hilang,2000-2019,24
+kategori,Sayur-sayuran,62.8,62.8,% suplai domestik yang hilang,2000-2019,24
+kategori,Daging,30.7,30.7,% suplai domestik yang hilang,2000-2019,24
+kategori,Telur,23.5,23.5,% suplai domestik yang hilang,2000-2019,24
+kategori,Susu,19.5,19.5,% suplai domestik yang hilang,2000-2019,24
+kategori,Ikan,29.9,29.9,% suplai domestik yang hilang,2000-2019,24
+kategori,Minyak dan lemak,4.7,4.7,% suplai domestik yang hilang,2000-2019,24
+dampak,Orang yang bisa diberi makan (energi),61.0,125.0,juta orang per tahun,2000-2019,43
+dampak,Sisa makanan yang masih layak makan,44.0,44.0,% food waste,2000-2019,22
