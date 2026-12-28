@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="464.542pt" height="424.656pt" viewBox="0 0 464.542 424.656" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-28T15:31:25.089872</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 424.656 
+L 464.542 424.656 
+L 464.542 0 
+L 0 0 
+L 0 424.656 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.898 84.123 
+L 200.932 84.123 
+L 200.932 407.179657 
+L 192.385 414.587057 
+L 183.838 407.179657 
+L 175.291 414.587057 
+L 166.744 407.179657 
+L 158.197 414.587057 
+L 149.65 407.179657 
+L 141.103 414.587057 
+L 132.556 407.179657 
+L 124.009 414.587057 
+L 115.462 407.179657 
+L 106.915 414.587057 
+L 98.368 407.179657 
+L 89.821 414.587057 
+L 81.274 407.179657 
+L 72.727 414.587057 
+L 64.18 407.179657 
+L 55.633 414.587057 
+L 47.086 407.179657 
+L 38.539 414.587057 
+L 29.992 407.179657 
+L 21.445 414.587057 
+L 12.898 407.179657 
+z
+" clip-path="url(#pc6129c3153)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 12.898 147.54174 
+L 200.932 147.54174 
+L 200.932 84.123 
+L 12.898 84.123 
+z
+" clip-path="url(#pc6129c3153)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 263.61 84.123 
+L 451.644 84.123 
+L 451.644 351.929 
+L 443.097 359.3364 
+L 434.55 351.929 
+L 426.003 359.3364 
+L 417.456 351.929 
+L 408.909 359.3364 
+L 400.362 351.929 
+L 391.815 359.3364 
+L 383.268 351.929 
+L 374.721 359.3364 
+L 366.174 351.929 
+L 357.627 359.3364 
+L 349.08 351.929 
+L 340.533 359.3364 
+L 331.986 351.929 
+L 323.439 359.3364 
+L 314.892 351.929 
+L 306.345 359.3364 
+L 297.798 351.929 
+L 289.251 359.3364 
+L 280.704 351.929 
+L 272.157 359.3364 
+L 263.61 351.929 
+z
+" clip-path="url(#pc6129c3153)" style="fill: #fbe3a2"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 263.61 147.54174 
+L 451.644 147.54174 
+L 451.644 84.123 
+L 263.61 84.123 
+z
+" clip-path="url(#pc6129c3153)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 263.61 84.123 
+L 451.644 84.123 
+L 451.644 266.459 
+L 443.097 273.8664 
+L 434.55 266.459 
+L 426.003 273.8664 
+L 417.456 266.459 
+L 408.909 273.8664 
+L 400.362 266.459 
+L 391.815 273.8664 
+L 383.268 266.459 
+L 374.721 273.8664 
+L 366.174 266.459 
+L 357.627 273.8664 
+L 349.08 266.459 
+L 340.533 273.8664 
+L 331.986 266.459 
+L 323.439 273.8664 
+L 314.892 266.459 
+L 306.345 273.8664 
+L 297.798 266.459 
+L 289.251 273.8664 
+L 280.704 266.459 
+L 272.157 273.8664 
+L 263.61 266.459 
+z
+" clip-path="url(#pc6129c3153)" style="fill: #f5b80f"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 263.61 147.54174 
+L 451.644 147.54174 
+L 451.644 84.123 
+L 263.61 84.123 
+z
+" clip-path="url(#pc6129c3153)" style="fill: #257de0"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 12.898 147.54174 
+L 200.932 147.54174 
+" clip-path="url(#pc6129c3153)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 263.61 147.54174 
+L 451.644 147.54174 
+" clip-path="url(#pc6129c3153)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 263.61 147.54174 
+L 451.644 147.54174 
+" clip-path="url(#pc6129c3153)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="106.915" y="107.883359" transform="rotate(-0 106.915 107.883359)">dibayar pelanggan</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="106.915" y="134.382781" transform="rotate(-0 106.915 134.382781)">Rp1.113</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="357.627" y="107.883359" transform="rotate(-0 357.627 107.883359)">dibayar pelanggan</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="357.627" y="134.382781" transform="rotate(-0 357.627 134.382781)">Rp1.113</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="357.627" y="107.883359" transform="rotate(-0 357.627 107.883359)">dibayar pelanggan</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="357.627" y="134.382781" transform="rotate(-0 357.627 134.382781)">Rp1.113</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="106.915" y="28.970484" transform="rotate(-0 106.915 28.970484)">Diesel</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 14.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="106.915" y="62.249168" transform="rotate(-0 106.915 62.249168)">Rp5.670 per kWh</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="357.627" y="28.970484" transform="rotate(-0 357.627 28.970484)">Surya dan baterai</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 14.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="357.627" y="62.249168" transform="rotate(-0 357.627 62.249168)">Rp3.200-4.700 per kWh</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #ffffff" transform="translate(50.744375 207.791125)">ditutup PLN dan</text>
+    <text style="font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #ffffff" transform="translate(39.578281 224.591125)">subsidi pemerintah</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 32px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="106.915" y="277.6205" transform="rotate(-0 106.915 277.6205)">Rp4.557</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 13px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(305.468563 196.719187)">ditutup PLN dan</text>
+    <text style="font-size: 13px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(295.100047 212.319187)">subsidi pemerintah</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(315.869813 305.30525)">rentang biaya</text>
+    <text style="font-size: 12px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(321.527625 320.86775)">enam lokasi</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11.5px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="357.627" y="409.047754" transform="rotate(-0 357.627 409.047754)">sudah termasuk diesel cadangan</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="357.627" y="384.83568" transform="rotate(-0 357.627 384.83568)">17-44% lebih murah</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc6129c3153">
+   <rect x="7.2" y="7.2" width="450.142" height="410.256"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.6pt" height="390.029268pt" viewBox="0 0 516.6 390.029268" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-28T15:31:21.692816</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 390.029268 
+L 516.6 390.029268 
+L 516.6 0 
+L 0 0 
+L 0 390.029268 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 11.282927 98.657561 
+L 109.273171 98.657561 
+L 60.278049 56.195122 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #c3c8d0"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 19.44878 215.429268 
+L 101.107317 215.429268 
+L 101.107317 102.875148 
+L 19.44878 102.875148 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 19.44878 102.875148 
+L 101.107317 102.875148 
+L 101.107317 101.307379 
+L 19.44878 101.307379 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #9cc8f5"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 19.44878 101.307379 
+L 101.107317 101.307379 
+L 101.107317 101.107317 
+L 19.44878 101.107317 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #191919"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 162.35122 98.657561 
+L 260.341463 98.657561 
+L 211.346341 56.195122 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #c3c8d0"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 170.517073 215.429268 
+L 252.17561 215.429268 
+L 252.17561 127.984839 
+L 170.517073 127.984839 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 170.517073 127.984839 
+L 252.17561 127.984839 
+L 252.17561 102.155435 
+L 170.517073 102.155435 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #9cc8f5"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 170.517073 102.155435 
+L 252.17561 102.155435 
+L 252.17561 101.107317 
+L 170.517073 101.107317 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #191919"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 284.839024 98.657561 
+L 382.829268 98.657561 
+L 333.834146 56.195122 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #c3c8d0"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 293.004878 215.429268 
+L 374.663415 215.429268 
+L 374.663415 156.526986 
+L 293.004878 156.526986 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 293.004878 156.526986 
+L 374.663415 156.526986 
+L 374.663415 107.409209 
+L 293.004878 107.409209 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #9cc8f5"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 293.004878 107.409209 
+L 374.663415 107.409209 
+L 374.663415 101.107317 
+L 293.004878 101.107317 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #191919"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 407.326829 98.657561 
+L 505.317073 98.657561 
+L 456.321951 56.195122 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #c3c8d0"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 415.492683 215.429268 
+L 497.15122 215.429268 
+L 497.15122 197.679231 
+L 415.492683 197.679231 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 415.492683 197.679231 
+L 497.15122 197.679231 
+L 497.15122 107.938075 
+L 415.492683 107.938075 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #9cc8f5"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 415.492683 107.938075 
+L 497.15122 107.938075 
+L 497.15122 101.107317 
+L 415.492683 101.107317 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #191919"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 19.44878 25.981463 
+L 33.330732 25.981463 
+L 33.330732 12.099512 
+L 19.44878 12.099512 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 182.765854 25.981463 
+L 196.647805 25.981463 
+L 196.647805 12.099512 
+L 182.765854 12.099512 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #9cc8f5"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 346.082927 25.981463 
+L 359.964878 25.981463 
+L 359.964878 12.099512 
+L 346.082927 12.099512 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #191919"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 19.44878 377.113171 
+L 245.964018 377.113171 
+L 245.964018 311.786341 
+L 19.44878 311.786341 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #f5b80f"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 248.413774 377.113171 
+L 374.089507 377.113171 
+L 374.089507 311.786341 
+L 248.413774 311.786341 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 376.539263 377.113171 
+L 494.701463 377.113171 
+L 494.701463 311.786341 
+L 376.539263 311.786341 
+z
+" clip-path="url(#p7ac865ffc4)" style="fill: #9cc8f5"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="60.278049" y="164.867052" transform="rotate(-0 60.278049 164.867052)">98,5%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #666666" transform="translate(22.943986 236.299028)">Rata-rata</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #666666" transform="translate(21.850236 251.914497)">Indonesia</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="211.346341" y="177.421898" transform="rotate(-0 211.346341 177.421898)">76%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="211.346341" y="120.784981" transform="rotate(-0 211.346341 120.784981)">23%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(186.962279 234.942778)">Papua</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(181.380873 251.914497)">Selatan</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="333.834146" y="191.692971" transform="rotate(-0 333.834146 191.692971)">52%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="333.834146" y="137.682941" transform="rotate(-0 333.834146 137.682941)">43%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="333.834146" y="88.412329" transform="rotate(-0 333.834146 88.412329)">5%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(309.450084 234.942778)">Papua</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(305.539928 250.503559)">Tengah</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="456.321951" y="210.7105" transform="rotate(-0 456.321951 210.7105)">16%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="456.321951" y="158.523497" transform="rotate(-0 456.321951 158.523497)">78%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="456.321951" y="88.412329" transform="rotate(-0 456.321951 88.412329)">6%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(431.937889 234.942778)">Papua</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; fill: #191919" transform="translate(406.782732 250.288091)">Pegunungan</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 13px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="39.863415" y="22.826241" transform="rotate(-0 39.863415 22.826241)">Listrik PLN</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 13px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="203.180488" y="22.826241" transform="rotate(-0 203.180488 22.826241)">Sumber lain</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 13px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="366.497561" y="22.826241" transform="rotate(-0 366.497561 22.826241)">Tanpa listrik</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="19.44878" y="300.725071" transform="rotate(-0 19.44878 300.725071)">1.208 desa berlistrik di Papua Tengah</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 28px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="133.931277" y="340.290998" transform="rotate(-0 133.931277 340.290998)">48%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="133.931277" y="365.792095" transform="rotate(-0 133.931277 365.792095)">hanya paket lampu surya</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="312.476518" y="337.433577" transform="rotate(-0 312.476518 337.433577)">27%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="312.476518" y="365.272486" transform="rotate(-0 312.476518 365.272486)">listrik PLN</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="436.845241" y="337.433577" transform="rotate(-0 436.845241 337.433577)">25%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 11px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="436.845241" y="365.272486" transform="rotate(-0 436.845241 365.272486)">sumber lain</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7ac865ffc4">
+   <rect x="7.2" y="7.2" width="502.2" height="375.629268"/>
+  </clipPath>
+ </defs>
+</svg>
